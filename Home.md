@@ -1,0 +1,1 @@
+El primero de los 6 videos esta hecho ahora de una forma mas programatica donde funciones toman datos de entradas de un archivo externo que especifican el texto, duración, posición y escala del mismo. Falta agregar subrutinas necesarias para los siguientes videos como las de transición y movimiento. 
